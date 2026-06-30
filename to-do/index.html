@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<!-- 문서 메타 정보 및 스타일시트 -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>나의 할 일 목록</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 메인 컨테이너 -->
+  <div class="container">
+    <!-- 페이지 제목 -->
+    <h1 class="title">📝나의 할 일📝</h1>
+    <!-- 할 일 입력 영역 -->
+    <div class="input-row">
+      <input
+        type="text"
+        id="todo-input"
+        placeholder="할 일을 입력하세요."
+        autocomplete="off"
+      />
+      <button id="add-btn">추가</button>
+    </div>
+    <!-- 알림 메시지 영역 -->
+    <div id="alert-msg" class="alert-msg" aria-live="polite"></div>
+    <!-- 필터 버튼 영역 -->
+    <div class="filter-row">
+      <button class="filter-btn" data-filter="all">전체</button>
+      <button class="filter-btn filter-btn--active" data-filter="active">미완료</button>
+      <button class="filter-btn" data-filter="done">완료</button>
+    </div>
+    <!-- 카운트 영역 -->
+    <div id="todo-count" class="todo-count"></div>
+    <!-- 할 일 목록 -->
+    <ul id="todo-list"></ul>
+    <!-- 전체 삭제 버튼 -->
+    <div class="actions">
+      <button id="clear-btn">전체 삭제</button>
+    </div>
+  </div>
+  <!-- 앱 초기화 스크립트 -->
+  <script src="main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<!-- 문서 메타 정보 및 스타일시트 -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>스네이크 게임</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ▼전체 래퍼 -->
+  <div class="wrapper">
+    <!-- ▼게임 패널 -->
+    <div class="game-panel">
+      <!-- ▼제목 -->
+      <div class="game-title">
+        <h1>스네이크 게임</h1>
+      </div>
+      <!-- ▲제목 -->
+
+      <!-- ▼점수판 -->
+      <div class="scoreboard">
+        <div class="score-item">
+          <span class="score-label">점수</span>
+          <span class="score-value" id="score">0</span>
+        </div>
+        <div class="score-item">
+          <span class="score-label">레벨</span>
+          <span class="score-value" id="level">1</span>
+        </div>
+        <div class="score-item">
+          <span class="score-label">최고 점수</span>
+          <span class="score-value" id="high-score">0</span>
+        </div>
+      </div>
+      <!-- ▲점수판 -->
+
+      <!-- ▼난이도 선택 -->
+      <div class="difficulty-bar">
+        <label class="difficulty-label" for="difficulty">난이도</label>
+        <select id="difficulty">
+          <option value="200">쉬움</option>
+          <option value="150" selected>보통</option>
+          <option value="100">어려움</option>
+          <option value="50">매우 어려움</option>
+        </select>
+      </div>
+      <!-- ▲난이도 선택 -->
+
+      <!-- ▼캔버스 영역 -->
+      <div class="canvas-wrapper">
+        <canvas id="game-canvas" width="400" height="400"></canvas>
+        <div id="canvas-overlay" class="canvas-overlay" hidden>
+          <span>일시정지</span>
+        </div>
+      </div>
+      <!-- ▲캔버스 영역 -->
+
+      <!-- ▼버튼 영역 -->
+      <div class="btn-area">
+        <p id="game-msg"></p>
+        <div class="btn-row">
+          <button id="action-btn">게임 시작</button>
+          <button id="pause-btn" hidden>일시정지</button>
+        </div>
+      </div>
+      <!-- ▲버튼 영역 -->
+    </div>
+    <!-- ▲게임 패널 -->
+  </div>
+  <!-- ▲전체 래퍼 -->
+
+  <!-- 앱 초기화 스크립트 -->
+  <script src="main.js" defer></script>
+</body>
+</html>

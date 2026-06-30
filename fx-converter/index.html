@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<!-- 문서 메타 정보 및 스타일시트 -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>환율 변환기</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 환율 변환기 카드 컨테이너 -->
+  <div class="card">
+    <!-- 제목 -->
+    <h2 class="title">🪙환율 변환기</h2>
+
+    <!-- 금액 입력 영역 -->
+    <div class="form-group">
+      <label for="amount">금액</label>
+      <input type="text" id="amount" inputmode="decimal" placeholder="금액을 입력하세요." />
+    </div>
+
+    <!-- 기준 통화 선택 영역 -->
+    <div class="form-group">
+      <label for="from-currency">기준 통화</label>
+      <select id="from-currency" disabled>
+        <option value="">선택하세요</option>
+      </select>
+    </div>
+
+    <!-- 통화 교환 버튼 영역 -->
+    <div class="form-group">
+      <button class="btn-swap">Ⓜ️통화 교환</button>
+    </div>
+
+    <!-- 대상 통화 선택 영역 -->
+    <div class="form-group">
+      <label for="to-currency">대상 통화</label>
+      <select id="to-currency" disabled>
+        <option value="">선택하세요</option>
+      </select>
+    </div>
+
+    <!-- 변환 버튼 영역 -->
+    <div class="form-group">
+      <button class="btn-convert">변환</button>
+    </div>
+
+    <!-- 알림 영역 (기본 숨김) -->
+    <div class="notification" hidden></div>
+
+    <!-- 변환 결과 영역 (기본 숨김) -->
+    <div class="result-group">
+      <div class="result-item">
+        <span class="result-label">환율 : </span>
+        <span class="result-value" id="exchange-rate"></span>
+      </div>
+      <div class="result-item">
+        <span class="result-label">변환 금액 : </span>
+        <span class="result-value" id="converted-amount"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 앱 초기화 스크립트 -->
+  <script src="main.js" defer></script>
+</body>
+</html>
